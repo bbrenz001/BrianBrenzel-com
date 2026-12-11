@@ -1,0 +1,253 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={`Work · ${SITE_TITLE}`} description="Automation builds for small businesses. Real projects, real results." />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<div class="page-header">
+				<p class="page-label">// WORK</p>
+				<h1>Projects</h1>
+				<p class="page-desc">
+					A few recent builds. Each one starts with a manual process that was costing someone time or leads.
+				</p>
+			</div>
+
+			<section class="projects">
+
+				<div class="project-card">
+					<div class="project-meta">
+						<p class="project-label">// 01</p>
+						<span class="project-tag">Lead capture · CRM logging · Email notification</span>
+					</div>
+					<h2>Landscape contractor</h2>
+					<p class="project-desc">
+						A landscape contractor in the Pacific Northwest was getting quote requests through his website and
+						losing track of them. No consistent follow-up, no log of who reached out.
+					</p>
+					<p class="project-desc">
+						Built a contact form that posts directly to an automation workflow. Every submission logs to a Google
+						Sheet with a timestamp and all contact details. An email notification goes out instantly so nothing
+						sits unread. The contractor gets a clean record of every lead and a heads-up the moment it comes in.
+					</p>
+					<ul class="project-tech">
+						<li>Custom HTML contact form</li>
+						<li>n8n automation workflow</li>
+						<li>Google Sheets CRM log</li>
+						<li>Email notification on each submission</li>
+					</ul>
+				</div>
+
+				<div class="project-card">
+					<div class="project-meta">
+						<p class="project-label">// 02</p>
+						<span class="project-tag">Post-treatment follow-up · Review request · SMS</span>
+					</div>
+					<h2>Med spa review request system</h2>
+					<p class="project-desc">
+						Demo build for a med spa that wanted to automate post-treatment follow-up. Most review requests
+						get forgotten because staff are busy with the next client by the time the last one walks out.
+					</p>
+					<p class="project-desc">
+						The system sends a personalized follow-up message after a treatment, addressed by the client's
+						name and referencing the specific service. It asks for a review while the experience is still fresh.
+						Built as a proof of concept with a live demo form.
+					</p>
+					<ul class="project-tech">
+						<li>Trigger from intake form submission</li>
+						<li>Personalized follow-up message per treatment type</li>
+						<li>n8n automation workflow</li>
+						<li>Demo form with real workflow logic</li>
+					</ul>
+				</div>
+
+				<div class="project-card">
+					<div class="project-meta">
+						<p class="project-label">// 03</p>
+						<span class="project-tag">Website build · Lead capture · CRM logging</span>
+					</div>
+					<h2>Relationship consultant</h2>
+					<p class="project-desc">
+						Built the website and lead capture system for a Spanish-language relationship consulting practice
+						serving Latina women in the US. The site had been live for months but the contact form was silently
+						broken and no leads were coming through.
+					</p>
+					<p class="project-desc">
+						Replaced the broken form handler, added a phone field, and connected the form to an n8n workflow.
+						Every inquiry now logs to Google Sheets and triggers an email notification. The consultant gets
+						a record of every new lead and a notification the moment someone reaches out.
+					</p>
+					<ul class="project-tech">
+						<li>Cloudflare Pages site</li>
+						<li>Rebuilt contact form with phone capture</li>
+						<li>n8n automation workflow</li>
+						<li>Google Sheets CRM log</li>
+						<li>Gmail notification on each submission</li>
+					</ul>
+				</div>
+
+			</section>
+
+			<section class="cta-block">
+				<div class="cta-inner">
+					<p class="page-label">// GET STARTED</p>
+					<h2>Have something similar?</h2>
+					<p>If leads are slipping or you're logging things by hand, reach out. Most builds take less than a week.</p>
+					<a href="/contact" class="btn btn-primary">Get in touch</a>
+				</div>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.page-header {
+		margin-bottom: 3em;
+	}
+
+	.page-label {
+		font-family: ui-monospace, 'Cascadia Code', 'Fira Mono', monospace;
+		font-size: 0.78em;
+		letter-spacing: 0.1em;
+		color: var(--moss);
+		margin: 0 0 0.75em 0;
+	}
+
+	.page-header h1 {
+		font-size: 2.4em;
+		margin: 0 0 0.5em 0;
+	}
+
+	.page-desc {
+		color: var(--silver);
+		font-size: 0.95em;
+		max-width: 560px;
+		margin: 0;
+		line-height: 1.75;
+	}
+
+	/* ── Projects ──────────────────────────────── */
+	.projects {
+		display: flex;
+		flex-direction: column;
+		gap: 0;
+		margin-bottom: 4em;
+	}
+
+	.project-card {
+		border-top: 1px solid var(--bg-border);
+		padding: 2em 0;
+	}
+	.project-card:last-child {
+		border-bottom: 1px solid var(--bg-border);
+	}
+
+	.project-meta {
+		display: flex;
+		align-items: center;
+		gap: 1em;
+		margin-bottom: 0.6em;
+	}
+
+	.project-label {
+		font-family: ui-monospace, 'Cascadia Code', 'Fira Mono', monospace;
+		font-size: 0.75em;
+		letter-spacing: 0.1em;
+		color: var(--moss);
+		margin: 0;
+		flex-shrink: 0;
+	}
+
+	.project-tag {
+		font-size: 0.78em;
+		color: var(--silver);
+		font-family: ui-monospace, 'Cascadia Code', 'Fira Mono', monospace;
+		letter-spacing: 0.04em;
+	}
+
+	.project-card h2 {
+		font-size: 1.25em;
+		margin: 0 0 0.75em 0;
+		color: var(--text);
+	}
+
+	.project-desc {
+		font-size: 0.95em;
+		color: var(--silver);
+		max-width: 640px;
+		margin: 0 0 0.75em 0;
+		line-height: 1.7;
+	}
+
+	.project-tech {
+		margin: 1em 0 0 0;
+		padding-left: 1.25em;
+		display: flex;
+		flex-direction: column;
+		gap: 0.25em;
+	}
+
+	.project-tech li {
+		font-size: 0.88em;
+		color: var(--silver-light);
+		line-height: 1.6;
+	}
+
+	/* ── CTA ───────────────────────────────────── */
+	.cta-block {
+		margin-bottom: 2em;
+	}
+
+	.cta-inner {
+		background-color: var(--bg-surface);
+		border: 1px solid var(--bg-border);
+		border-radius: 8px;
+		padding: 2.5em;
+	}
+
+	.cta-inner h2 {
+		font-size: 1.5em;
+		margin: 0 0 0.6em 0;
+		color: var(--text);
+	}
+
+	.cta-inner p {
+		font-size: 0.95em;
+		color: var(--silver);
+		max-width: 480px;
+		margin: 0 0 1.5em 0;
+		line-height: 1.7;
+	}
+
+	.btn {
+		display: inline-block;
+		padding: 0.65em 1.4em;
+		border-radius: 4px;
+		font-size: 0.95em;
+		font-weight: 600;
+		cursor: pointer;
+		text-decoration: none;
+		transition: all 0.15s ease;
+	}
+	.btn:hover { text-decoration: none; }
+
+	.btn-primary {
+		background-color: var(--red);
+		color: #FFFFFF;
+	}
+	.btn-primary:hover { background-color: var(--red-dark); }
+
+	@media (max-width: 720px) {
+		.cta-inner { padding: 1.5em; }
+		.project-meta { flex-wrap: wrap; gap: 0.5em; }
+	}
+</style>
