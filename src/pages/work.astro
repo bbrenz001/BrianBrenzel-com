@@ -38,6 +38,16 @@ import { SITE_TITLE } from '../consts';
 						Sheet with a timestamp and all contact details. An email notification goes out instantly so nothing
 						sits unread. The contractor gets a clean record of every lead and a heads-up the moment it comes in.
 					</p>
+					<div class="project-images">
+						<div class="img-wrap">
+							<img src="/images/work/oll-website.png" alt="Outdoor Living Landscape website" loading="lazy" />
+							<p class="img-caption">Client website</p>
+						</div>
+						<div class="img-wrap">
+							<img src="/images/work/oll-workflow.png" alt="n8n lead capture workflow with execution history" loading="lazy" />
+							<p class="img-caption">n8n automation workflow</p>
+						</div>
+					</div>
 					<ul class="project-tech">
 						<li>Custom HTML contact form</li>
 						<li>n8n automation workflow</li>
@@ -49,7 +59,7 @@ import { SITE_TITLE } from '../consts';
 				<div class="project-card">
 					<div class="project-meta">
 						<p class="project-label">// 02</p>
-						<span class="project-tag">Post-treatment follow-up · Review request · SMS</span>
+						<span class="project-tag">Post-treatment follow-up · Review request · Dedup check</span>
 					</div>
 					<h2>Med spa review request system</h2>
 					<p class="project-desc">
@@ -58,14 +68,25 @@ import { SITE_TITLE } from '../consts';
 					</p>
 					<p class="project-desc">
 						The system sends a personalized follow-up message after a treatment, addressed by the client's
-						name and referencing the specific service. It asks for a review while the experience is still fresh.
-						Built as a proof of concept with a live demo form.
+						name and referencing the specific service. It checks whether the client has already been asked
+						before sending, so no one gets the same request twice. Built as a proof of concept with a live
+						demo form.
 					</p>
+					<div class="project-images">
+						<div class="img-wrap">
+							<img src="/images/work/medspa-form.png" alt="Palm Oasis Med Spa demo intake form" loading="lazy" />
+							<p class="img-caption">Demo intake form</p>
+						</div>
+						<div class="img-wrap">
+							<img src="/images/work/medspa-workflow.png" alt="n8n post-treatment review request workflow" loading="lazy" />
+							<p class="img-caption">n8n automation workflow</p>
+						</div>
+					</div>
 					<ul class="project-tech">
 						<li>Trigger from intake form submission</li>
-						<li>Personalized follow-up message per treatment type</li>
+						<li>Personalized follow-up per treatment type</li>
+						<li>Dedup check before sending</li>
 						<li>n8n automation workflow</li>
-						<li>Demo form with real workflow logic</li>
 					</ul>
 				</div>
 
@@ -85,6 +106,16 @@ import { SITE_TITLE } from '../consts';
 						Every inquiry now logs to Google Sheets and triggers an email notification. The consultant gets
 						a record of every new lead and a notification the moment someone reaches out.
 					</p>
+					<div class="project-images">
+						<div class="img-wrap">
+							<img src="/images/work/doria-website.png" alt="Doria Alvarez relationship consulting website" loading="lazy" />
+							<p class="img-caption">Client website</p>
+						</div>
+						<div class="img-wrap">
+							<img src="/images/work/doria-workflow.png" alt="n8n contact form to CRM workflow" loading="lazy" />
+							<p class="img-caption">n8n automation workflow</p>
+						</div>
+					</div>
 					<ul class="project-tech">
 						<li>Cloudflare Pages site</li>
 						<li>Rebuilt contact form with phone capture</li>
@@ -188,8 +219,38 @@ import { SITE_TITLE } from '../consts';
 		line-height: 1.7;
 	}
 
+	/* ── Images ────────────────────────────────── */
+	.project-images {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 1em;
+		margin: 1.5em 0;
+	}
+
+	.img-wrap {
+		display: flex;
+		flex-direction: column;
+		gap: 0.4em;
+	}
+
+	.img-wrap img {
+		width: 100%;
+		border-radius: 6px;
+		border: 1px solid var(--bg-border);
+		display: block;
+	}
+
+	.img-caption {
+		font-family: ui-monospace, 'Cascadia Code', 'Fira Mono', monospace;
+		font-size: 0.72em;
+		color: var(--silver);
+		letter-spacing: 0.04em;
+		margin: 0;
+	}
+
+	/* ── Tech list ─────────────────────────────── */
 	.project-tech {
-		margin: 1em 0 0 0;
+		margin: 0;
 		padding-left: 1.25em;
 		display: flex;
 		flex-direction: column;
@@ -249,5 +310,6 @@ import { SITE_TITLE } from '../consts';
 	@media (max-width: 720px) {
 		.cta-inner { padding: 1.5em; }
 		.project-meta { flex-wrap: wrap; gap: 0.5em; }
+		.project-images { grid-template-columns: 1fr; }
 	}
 </style>
