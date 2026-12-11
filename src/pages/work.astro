@@ -8,13 +8,13 @@ import { SITE_TITLE } from '../consts';
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title={`Work · ${SITE_TITLE}`} description="Automation builds for small businesses. Real projects, real results." />
+		<BaseHead title={`Work Â· ${SITE_TITLE}`} description="Automation builds for small businesses. Real projects, real results." />
 	</head>
 	<body>
 		<Header />
 		<main>
 			<div class="page-header">
-				<p class="page-label">// WORK</p>
+				<p class="page-label">WORK</p>
 				<h1>Projects</h1>
 				<p class="page-desc">
 					A few recent builds. Each one starts with a manual process that was costing someone time or leads.
@@ -25,18 +25,19 @@ import { SITE_TITLE } from '../consts';
 
 				<div class="project-card">
 					<div class="project-meta">
-						<p class="project-label">// 01</p>
-						<span class="project-tag">Lead capture · CRM logging · Email notification</span>
+						<p class="project-label">01</p>
+						<span class="project-tag">Lead capture Â· CRM logging Â· Email notification</span>
 					</div>
 					<h2>Landscape contractor</h2>
 					<p class="project-desc">
-						A landscape contractor in the Pacific Northwest was getting quote requests through his website and
-						losing track of them. No consistent follow-up, no log of who reached out.
+						Built the website and lead capture system for a San Diego landscape contractor. Quote requests
+						come in through the contact form and need to get to the right people fast. Missing one means
+						losing a job.
 					</p>
 					<p class="project-desc">
-						Built a contact form that posts directly to an automation workflow. Every submission logs to a Google
-						Sheet with a timestamp and all contact details. An email notification goes out instantly so nothing
-						sits unread. The contractor gets a clean record of every lead and a heads-up the moment it comes in.
+						Every form submission runs through an automation that logs the lead to a CRM spreadsheet, sends
+						an email notification, and posts an alert to the team Slack channel. The contractor and his crew
+						know about every new inquiry within seconds.
 					</p>
 					<div class="project-images">
 						<div class="img-wrap">
@@ -49,17 +50,19 @@ import { SITE_TITLE } from '../consts';
 						</div>
 					</div>
 					<ul class="project-tech">
-						<li>Custom HTML contact form</li>
+						<li>Website build</li>
+						<li>Custom contact form</li>
 						<li>n8n automation workflow</li>
-						<li>Google Sheets CRM log</li>
+						<li>CRM spreadsheet logging</li>
 						<li>Email notification on each submission</li>
+						<li>Slack team alert</li>
 					</ul>
 				</div>
 
 				<div class="project-card">
 					<div class="project-meta">
-						<p class="project-label">// 02</p>
-						<span class="project-tag">Post-treatment follow-up · Review request · Dedup check</span>
+						<p class="project-label">02</p>
+						<span class="project-tag">Post-treatment follow-up Â· Review request Â· Dedup check</span>
 					</div>
 					<h2>Med spa review request system</h2>
 					<p class="project-desc">
@@ -83,28 +86,29 @@ import { SITE_TITLE } from '../consts';
 						</div>
 					</div>
 					<ul class="project-tech">
-						<li>Trigger from intake form submission</li>
+						<li>Demo intake form</li>
+						<li>Trigger on form submission</li>
 						<li>Personalized follow-up per treatment type</li>
-						<li>Dedup check before sending</li>
+						<li>Dedup check (no repeat requests)</li>
 						<li>n8n automation workflow</li>
+						<li>CRM spreadsheet logging</li>
 					</ul>
 				</div>
 
 				<div class="project-card">
 					<div class="project-meta">
-						<p class="project-label">// 03</p>
-						<span class="project-tag">Website build · Lead capture · CRM logging</span>
+						<p class="project-label">03</p>
+						<span class="project-tag">Website build Â· Lead capture Â· CRM logging</span>
 					</div>
 					<h2>Relationship consultant</h2>
 					<p class="project-desc">
 						Built the website and lead capture system for a Spanish-language relationship consulting practice
-						serving Latina women in the US. The site had been live for months but the contact form was silently
-						broken and no leads were coming through.
+						serving Latina women in the US.
 					</p>
 					<p class="project-desc">
-						Replaced the broken form handler, added a phone field, and connected the form to an n8n workflow.
-						Every inquiry now logs to Google Sheets and triggers an email notification. The consultant gets
-						a record of every new lead and a notification the moment someone reaches out.
+						Designed the contact form with name, email, phone, and message fields, then connected it to an
+						automation workflow. Every inquiry logs to a CRM spreadsheet and triggers an email notification
+						so the consultant knows immediately when someone reaches out.
 					</p>
 					<div class="project-images">
 						<div class="img-wrap">
@@ -117,11 +121,11 @@ import { SITE_TITLE } from '../consts';
 						</div>
 					</div>
 					<ul class="project-tech">
-						<li>Cloudflare Pages site</li>
-						<li>Rebuilt contact form with phone capture</li>
+						<li>Cloudflare Pages website</li>
+						<li>Contact form with phone capture</li>
 						<li>n8n automation workflow</li>
-						<li>Google Sheets CRM log</li>
-						<li>Gmail notification on each submission</li>
+						<li>CRM spreadsheet logging</li>
+						<li>Email notification on each submission</li>
 					</ul>
 				</div>
 
@@ -129,7 +133,7 @@ import { SITE_TITLE } from '../consts';
 
 			<section class="cta-block">
 				<div class="cta-inner">
-					<p class="page-label">// GET STARTED</p>
+					<p class="page-label">GET STARTED</p>
 					<h2>Have something similar?</h2>
 					<p>If leads are slipping or you're logging things by hand, reach out. Most builds take less than a week.</p>
 					<a href="/contact" class="btn btn-primary">Get in touch</a>
@@ -166,7 +170,7 @@ import { SITE_TITLE } from '../consts';
 		line-height: 1.75;
 	}
 
-	/* ── Projects ──────────────────────────────── */
+	/* â”€â”€ Projects â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 	.projects {
 		display: flex;
 		flex-direction: column;
@@ -219,7 +223,7 @@ import { SITE_TITLE } from '../consts';
 		line-height: 1.7;
 	}
 
-	/* ── Images ────────────────────────────────── */
+	/* â”€â”€ Images â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 	.project-images {
 		display: grid;
 		grid-template-columns: 1fr 1fr;
@@ -248,7 +252,7 @@ import { SITE_TITLE } from '../consts';
 		margin: 0;
 	}
 
-	/* ── Tech list ─────────────────────────────── */
+	/* â”€â”€ Tech list â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 	.project-tech {
 		margin: 0;
 		padding-left: 1.25em;
@@ -263,7 +267,7 @@ import { SITE_TITLE } from '../consts';
 		line-height: 1.6;
 	}
 
-	/* ── CTA ───────────────────────────────────── */
+	/* â”€â”€ CTA â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 	.cta-block {
 		margin-bottom: 2em;
 	}
